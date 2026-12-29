@@ -27,3 +27,6 @@ The script sets up three tables (`Customers`, `Orders`, and `Employees`), popula
 .
 ├── README.md
 └── data_transformer.sql
+
+
+Video Link -- https://drive.google.com/file/d/1NiVvU2Ox1wzVBHp39A0RMbQogNKF2en-/view?usp=sharing
